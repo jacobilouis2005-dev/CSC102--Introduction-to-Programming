@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel = "stylesheet" href = "first html.css">
+    <title>*******   Tab Title CSC102</title>
+</head>
+<body>
+    <!--Jill wrote this
+    and this
+    date 3/926
+      -->
+       <h1>
+            This is a BIG header!  
+            <br>
+            a;dkfj;asdfh;aeiohg;aig
+       </h1>
+       <h6>
+         This is itty bitty!
+       </h6>
+       <p>
+            This is sentence 1 of para 1.  This is sentence 2.
+            as;dfkjhasoihg aer
+            <br>
+            qwertyuiop[poiuhjk]
+       </p>
+       <ul>
+          <li>bacon</li>
+           <br>
+            <li>bread</li>
+           <li> lettuce</li>
+       
+       </ul>
+<h1>
+    Favorite Colors
+</h1>
+       <ol>
+ 
+            <li>Purple</li>
+            <li>Blue</li>
+           <li>Pink</li>
+       </ol>
+       <img src = "images/dog1.jpg"/>
+     
+<script>
+    alert("this is an alert - don't use often!");
+</script>
+ 
+<button>plain button</button>
+ 
+</body>
+<footer>
+    Copyright JC 2026
+    Don't mess with copyright!
+</footer>
+</html>
